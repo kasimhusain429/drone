@@ -29,6 +29,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.stackdump
 
 # env files (can opt-in for committing if needed)
 .env*
@@ -40,4 +41,14 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# local archives, tooling, and generated scratch
 ffmpeg.zip
+.claude/
+CLAUDE.md
+.playwright-mcp/
+.vscode/
+.idea/
+Thumbs.db
+*.log
+blender/*.png
+blender/*.blend*
